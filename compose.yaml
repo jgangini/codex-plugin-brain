@@ -1,0 +1,30 @@
+services:
+  brain:
+    build: .
+    ports:
+      - "127.0.0.1:${BRAIN_LOCAL_PORT:-8765}:8765"
+    environment:
+      BRAIN_BIND: "0.0.0.0"
+      BRAIN_PORT: "8765"
+      BRAIN_DATA_DIR: /data
+      BRAIN_COGNEE_ENABLED: "${BRAIN_COGNEE_ENABLED:-0}"
+      BRAIN_ALLOWED_HOSTS: "localhost:${BRAIN_LOCAL_PORT:-8765},127.0.0.1:${BRAIN_LOCAL_PORT:-8765},${BRAIN_ALLOWED_HOSTS:-}"
+      HOME: /data
+      HF_HOME: /data/models
+    env_file:
+      - path: ./secrets/cognee.env
+        required: false
+    volumes:
+      - brain-data:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    init: true
+    restart: unless-stopped
+
+volumes:
+  brain-data:

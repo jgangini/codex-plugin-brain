@@ -1,0 +1,19 @@
+{
+  "name": "brain",
+  "interface": {
+    "displayName": "Brain"
+  },
+  "plugins": [
+    {
+      "name": "codex-plugin-brain",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-plugin-brain"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

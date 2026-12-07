@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+data/
+state/
+secrets/
+*.pem
+*.key
+.coverage
+reports/
+.sentrux/baseline.json
+*.log

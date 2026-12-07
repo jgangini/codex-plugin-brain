@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-plugin-brain",
+  "version": "0.1.0",
+  "description": "Connect Codex to private and shared Brain libraries. Search project sources and cite exact passages.",
+  "author": {
+    "name": "Joel Gangini"
+  },
+  "repository": "https://github.com/jgangini/codex-plugin-brain",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/setup-brain/SKILL.md",
+      "interface": {
+        "displayName": "Brain",
+        "shortDescription": "Private Brain libraries",
+        "longDescription": "Connect a library shared with you or set up your own Brain instance. Use its read-only tools in Codex to find and cite original passages.",
+        "developerName": "Joel Gangini",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Check my Brain connection and help me query the library.",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}
