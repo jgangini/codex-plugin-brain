@@ -13,6 +13,8 @@ codex plugin marketplace add https://github.com/jgangini/codex-plugin-brain.git
 codex plugin add codex-plugin-brain@brain
 ```
 
+En Whiteboard, abre **AI Assistant → Plugins → Brain** para ver la ficha y sus skills. Si tu cliente no abre la guía al instalar, ejecuta el skill **setup-brain** desde Codex.
+
 ## Setup
 
 La guía pregunta si vas a **conectar una biblioteca compartida** o **crear la tuya**. Si la alojas, también pregunta **dónde corre Brain** y **quién podrá acceder**.

@@ -21,6 +21,20 @@ class PackageTests(unittest.TestCase):
         for field in ("logo", "composerIcon"):
             self.assertEqual((package / settings["interface"][field]).read_bytes()[:8], b"\x89PNG\r\n\x1a\n")
 
+    def test_whiteboard_compatibility_manifest_matches_agent_plugins_metadata(self):
+        package = ROOT / "plugins/codex-plugin-brain"
+        manifest = json.loads((package / "plugin.json").read_text(encoding="utf-8"))
+        compatibility = json.loads((package / ".codex-plugin/plugin.json").read_text(encoding="utf-8"))
+        for field in ("name", "version", "description", "author", "repository"):
+            self.assertEqual(compatibility[field], manifest[field])
+        settings = manifest["extensions"]["com.openai"]
+        self.assertEqual(compatibility["onboardingSkill"], settings["onboardingSkill"])
+        expected_interface = dict(settings["interface"])
+        expected_interface["defaultPrompt"] = [expected_interface["defaultPrompt"]]
+        self.assertEqual(compatibility["interface"], expected_interface)
+        skills = package / compatibility["skills"]
+        self.assertEqual({path.parent.name for path in skills.glob("*/SKILL.md")}, {"setup-brain", "query-brain"})
+
     def test_compose_publishes_only_loopback(self):
         compose = (ROOT / "compose.yaml").read_text(encoding="utf-8")
         self.assertRegex(compose, r'(?m)^\s+- "127\.0\.0\.1:\$\{BRAIN_LOCAL_PORT:-8765\}:8765"$')
