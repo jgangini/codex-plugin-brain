@@ -1,6 +1,6 @@
 {
   "name": "codex-plugin-brain",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Connect Codex to private and shared Brain libraries. Search project sources and cite exact passages.",
   "author": {
     "name": "Joel Gangini"

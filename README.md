@@ -84,4 +84,4 @@ El invitado recibe acceso de consulta a la biblioteca seleccionada. Las citas se
 
 ## Seguridad y procedencia
 
-[Controles y verificación](SECURITY.md). Glifo `brain-circuit` de Lucide, localizado con Vector Foundry y compuesto como icono de Brain. [Licencia de Lucide](plugins/codex-plugin-brain/assets/LUCIDE-LICENSE.txt).
+[Controles y verificación](SECURITY.md). Icono de Joel Gangini reutilizado de Vector Foundry sin modificaciones. [Archivo original](https://github.com/jgangini/codex-plugin-vector-foundry/blob/4771d136fed56335bc3b2d16aae708c0bd41c8a0/plugins/codex-plugin-vector-foundry/assets/icon.png) · [Licencia MIT](plugins/codex-plugin-brain/assets/VECTOR-FOUNDRY-LICENSE.txt).
