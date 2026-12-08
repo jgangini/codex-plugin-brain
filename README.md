@@ -7,16 +7,16 @@
 <p align="center">Consulta bibliotecas privadas desde Codex y cita el pasaje exacto de cada fuente.</p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-165D63?style=flat-square" alt="Licencia MIT"></a>
-  <a href="https://github.com/jgangini/codex-plugin-brain/releases/tag/v0.1.2"><img src="https://img.shields.io/badge/Brain-v0.1.2-165D63?style=flat-square" alt="Versión 0.1.2"></a>
+  <a href="LICENSE"><img src="docs/assets/badge-license-mit.svg" alt="Licencia MIT"></a>
+  <a href="https://github.com/jgangini/codex-plugin-brain/releases/tag/v0.1.2"><img src="docs/assets/badge-brain-version.svg" alt="Versión 0.1.2"></a>
 </p>
 
 <p align="center"><strong>Tecnologías</strong></p>
 
 <p align="center">
-  <a href="docs/architecture.md"><img src="https://img.shields.io/badge/Protocolo-MCP-165D63?style=flat-square" alt="Protocolo MCP"></a>
-  <a href="docs/setup.md"><img src="https://img.shields.io/badge/Servidor-Docker_Compose-165D63?style=flat-square" alt="Servidor con Docker Compose"></a>
-  <a href="docs/setup.md#activar-cognee"><img src="https://img.shields.io/badge/Búsqueda_opcional-Cognee-165D63?style=flat-square" alt="Búsqueda opcional con Cognee"></a>
+  <a href="docs/architecture.md"><img src="docs/assets/badge-mcp.svg" alt="Protocolo MCP"></a>
+  <a href="docs/setup.md"><img src="docs/assets/badge-docker-compose.svg" alt="Servidor con Docker Compose"></a>
+  <a href="docs/setup.md#activar-cognee"><img src="docs/assets/badge-cognee.svg" alt="Búsqueda opcional con Cognee"></a>
 </p>
 
 <p align="center">

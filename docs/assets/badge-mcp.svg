@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="22" viewBox="0 0 105 22" role="img">
+  <title>Protocolo: MCP</title>
+  <rect width="105" height="22" fill="#333b47"/>
+  <rect x="67" width="38" height="22" fill="#165d63"/>
+  <g fill="#fff" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">
+    <text x="33.5" y="15">Protocolo</text>
+    <text x="86" y="15">MCP</text>
+  </g>
+</svg>

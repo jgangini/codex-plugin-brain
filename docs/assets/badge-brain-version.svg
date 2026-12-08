@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="93" height="22" viewBox="0 0 93 22" role="img">
+  <title>Brain: v0.1.2</title>
+  <rect width="93" height="22" fill="#333b47"/>
+  <rect x="42" width="51" height="22" fill="#165d63"/>
+  <g fill="#fff" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">
+    <text x="21" y="15">Brain</text>
+    <text x="67.5" y="15">v0.1.2</text>
+  </g>
+</svg>
