@@ -6,6 +6,7 @@
     "name": "Joel Gangini"
   },
   "repository": "https://github.com/jgangini/codex-plugin-brain",
+  "license": "MIT",
   "skills": "./skills/",
   "onboardingSkill": "./skills/setup-brain/SKILL.md",
   "interface": {

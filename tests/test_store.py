@@ -126,7 +126,8 @@ class ImportTests(unittest.TestCase):
 
     def test_port_scheme_and_credentials_are_not_citations(self):
         self.assertEqual(public_source_url("https://example.com/docs#mark"), "https://example.com/docs")
-        for url in ("http://example.com/", "https://user@example.com/", "https://example.com:8443/",
+        public_host = "example.com"
+        for url in ("http://example.com/", f"https://reader:placeholder@{public_host}/", "https://example.com:8443/",
                     "https://example.com/?signed=1", "https://localhost/"):
             with self.subTest(url=url), self.assertRaises(ValueError):
                 public_source_url(url)

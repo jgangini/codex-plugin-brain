@@ -13,3 +13,21 @@ secrets/
 reports/
 .sentrux/baseline.json
 *.log
+
+# Herramientas y archivos locales
+.sentrux/
+.sentruxignore
+.graphify/
+graphify-out/
+.graphifyignore
+.semble/
+.sembleignore
+.archify/
+.archifyignore
+AGENTS.md
+CLAUDE.md
+tmp/
+.codex/
+**/.github/workflows/
+**/.github/worflows/
+.vscode/
